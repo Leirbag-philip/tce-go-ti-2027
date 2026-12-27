@@ -1,0 +1,1412 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Antigravity//TCE-GO TI 2027 Study Plan//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:TCE-GO TI 2027 (22 Dias)
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VTIMEZONE
+TZID:America/Sao_Paulo
+BEGIN:STANDARD
+TZOFFSETFROM:-0300
+TZOFFSETTO:-0300
+TZNAME:BRT
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:tce-go-2027-001@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261227T080000
+DTEND;TZID=America/Sao_Paulo:20261227T085000
+SUMMARY:[Anki] Anki (35 novos + revisões): IA/RAG + Sistemas Agentivos
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nProtocolo 50/10 — Revisão Espaça
+ da SM-2.\nAnki (35 novos + revisões): IA/RAG + Sistemas Agentivos
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki (35 novos + revisões): IA/RAG
+  + Sistemas Agentivos
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-002@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261227T090000
+DTEND;TZID=America/Sao_Paulo:20261227T114000
+SUMMARY:[Peso 2] IA/RAG\, ML (métricas) e Eng. de Software Assistida por 
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nFoco: Conhecimentos Específicos (Pe
+ so 2).\nUse blocos Pomodoro 50/10.\nIA/RAG\, ML (métricas) e Eng. de Sof
+ tware Assistida por IA / MCP — 20 questões + erros
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] IA/RAG\, ML (métricas) e Eng. de
+  Software Assistida por 
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-003@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261227T140000
+DTEND;TZID=America/Sao_Paulo:20261227T152000
+SUMMARY:[Discursiva] Estudo de Caso #01 (IA com RAG e Agentes MCP) — 65 m
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nPrática Deliberada — Método T-N-
+ A-C (Anti-Marcar-X).\nEstudo de Caso #01 (IA com RAG e Agentes MCP) — 6
+ 5 min\, 30 linhas\, método T-N-A-C
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Estudo de Caso #01 (IA com RA
+ G e Agentes MCP) — 65 m
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-004@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261227T183000
+DTEND;TZID=America/Sao_Paulo:20261227T194000
+SUMMARY:[Revisão] Autoavaliação no Espelho FCC + 15 flashcards de Discur
+ s
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nFechamento diário e consolidação 
+ pré-sono.\nAutoavaliação no Espelho FCC + 15 flashcards de Discursiva
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Autoavaliação no Espelho FCC 
+ + 15 flashcards de Discurs
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-005@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261228T080000
+DTEND;TZID=America/Sao_Paulo:20261228T085000
+SUMMARY:[Anki] Anki SM-2: revisões D+1 + Segurança da Informação
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nProtocolo 50/10 — Revisão Espaça
+ da SM-2.\nAnki SM-2: revisões D+1 + Segurança da Informação
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: revisões D+1 + Seguran
+ ça da Informação
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-006@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261228T090000
+DTEND;TZID=America/Sao_Paulo:20261228T114000
+SUMMARY:[Peso 2] Segurança da Info (CIDAN\, Zero Trust\, OWASP Top 10\, IS
+ O
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nFoco: Conhecimentos Específicos (Pe
+ so 2).\nUse blocos Pomodoro 50/10.\nSegurança da Info (CIDAN\, Zero Trus
+ t\, OWASP Top 10\, ISO 27001/27002\, Backup 3-2-1-1-0)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] Segurança da Info (CIDAN\, Zero 
+ Trust\, OWASP Top 10\, ISO
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-007@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261228T140000
+DTEND;TZID=America/Sao_Paulo:20261228T152000
+SUMMARY:[Discursiva] Estudo de Caso #02 (Ransomware\, PSI RA 17/2024 e LGP
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nPrática Deliberada — Método T-N-
+ A-C (Anti-Marcar-X).\nEstudo de Caso #02 (Ransomware\, PSI RA 17/2024 e L
+ GPD) — 65 min
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Estudo de Caso #02 (Ransomwar
+ e\, PSI RA 17/2024 e LGP
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-008@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261228T183000
+DTEND;TZID=America/Sao_Paulo:20261228T194000
+SUMMARY:[Revisão] Revisar Caderno de Erros + Mapa Mental Segurança/Legisl
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nFechamento diário e consolidação 
+ pré-sono.\nRevisar Caderno de Erros + Mapa Mental Segurança/Legislaçã
+ o
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Revisar Caderno de Erros + Mapa
+  Mental Segurança/Legisl
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-009@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261229T080000
+DTEND;TZID=America/Sao_Paulo:20261229T085000
+SUMMARY:[Anki] Anki SM-2: revisões D+3 + Legislação Aplicada à TI
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nProtocolo 50/10 — Revisão Espaça
+ da SM-2.\nAnki SM-2: revisões D+3 + Legislação Aplicada à TI
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: revisões D+3 + Legisla
+ ção Aplicada à TI
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-010@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261229T090000
+DTEND;TZID=America/Sao_Paulo:20261229T114000
+SUMMARY:[Peso 2] LGPD (arts. 6º\, 20\, 23\, 48)\, Lei 14.133/TIC (ETP/TR/S
+ LA
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nFoco: Conhecimentos Específicos (Pe
+ so 2).\nUse blocos Pomodoro 50/10.\nLGPD (arts. 6º\, 20\, 23\, 48)\, Lei
+  14.133/TIC (ETP/TR/SLA/lock-in)\, RA 17/2024\, RN 13/2016
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] LGPD (arts. 6º\, 20\, 23\, 48)\,
+  Lei 14.133/TIC (ETP/TR/SLA
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-011@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261229T140000
+DTEND;TZID=America/Sao_Paulo:20261229T152000
+SUMMARY:[Discursiva] Estudo de Caso #03 (Contratação TIC Lei 14.133 + COB
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nPrática Deliberada — Método T-N-
+ A-C (Anti-Marcar-X).\nEstudo de Caso #03 (Contratação TIC Lei 14.133 + 
+ COBIT/ITIL) — 65 min
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Estudo de Caso #03 (Contrata
+ ção TIC Lei 14.133 + COB
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-012@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261229T183000
+DTEND;TZID=America/Sao_Paulo:20261229T194000
+SUMMARY:[Revisão] Flashcards das Resoluções TCE-GO (13/2016\, 14/2024\, 
+ 17/
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nFechamento diário e consolidação 
+ pré-sono.\nFlashcards das Resoluções TCE-GO (13/2016\, 14/2024\, 17/20
+ 24\, 14/2025)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Flashcards das Resoluções TCE
+ -GO (13/2016\, 14/2024\, 17/
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-013@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261230T080000
+DTEND;TZID=America/Sao_Paulo:20261230T085000
+SUMMARY:[Anki] Anki SM-2: Engenharia de Software & Arquitetura
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nProtocolo 50/10 — Revisão Espaça
+ da SM-2.\nAnki SM-2: Engenharia de Software & Arquitetura
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: Engenharia de Software &
+  Arquitetura
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-014@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261230T090000
+DTEND;TZID=America/Sao_Paulo:20261230T114000
+SUMMARY:[Peso 2] Arquitetura (Camadas\, SOA\, Microsserviços\, EDA)\, SOLI
+ D\,
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nFoco: Conhecimentos Específicos (Pe
+ so 2).\nUse blocos Pomodoro 50/10.\nArquitetura (Camadas\, SOA\, Microsse
+ rviços\, EDA)\, SOLID\, GoF\, UML/BPMN\, Testes
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] Arquitetura (Camadas\, SOA\, Micr
+ osserviços\, EDA)\, SOLID\,
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-015@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261230T140000
+DTEND;TZID=America/Sao_Paulo:20261230T152000
+SUMMARY:[Discursiva] Estudo de Caso #04 (Monolito → Microsserviços + K8s
+  
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nPrática Deliberada — Método T-N-
+ A-C (Anti-Marcar-X).\nEstudo de Caso #04 (Monolito → Microsserviços + 
+ K8s + Observabilidade) — 65 min
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Estudo de Caso #04 (Monolito 
+ → Microsserviços + K8s 
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-016@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261230T183000
+DTEND;TZID=America/Sao_Paulo:20261230T194000
+SUMMARY:[Revisão] Mapa Mental Eng. Software & DevOps + correção de desvi
+ o
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nFechamento diário e consolidação 
+ pré-sono.\nMapa Mental Eng. Software & DevOps + correção de desvios gr
+ amaticais
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Mapa Mental Eng. Software & Dev
+ Ops + correção de desvio
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-017@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261231T080000
+DTEND;TZID=America/Sao_Paulo:20261231T085000
+SUMMARY:[Anki] Anki SM-2 (manhã mais leve): Banco de Dados
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nProtocolo 50/10 — Revisão Espaça
+ da SM-2.\nAnki SM-2 (manhã mais leve): Banco de Dados
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2 (manhã mais leve): Banco
+  de Dados
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-018@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261231T090000
+DTEND;TZID=America/Sao_Paulo:20261231T114000
+SUMMARY:[Peso 2] Normalização\, ACID/MVCC\, PostgreSQL vs Oracle\, Índic
+ es 
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nFoco: Conhecimentos Específicos (Pe
+ so 2).\nUse blocos Pomodoro 50/10.\nNormalização\, ACID/MVCC\, PostgreS
+ QL vs Oracle\, Índices B-Tree/GIN\, Redis/MongoDB\, Vetoriais
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] Normalização\, ACID/MVCC\, Post
+ greSQL vs Oracle\, Índices 
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-019@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20261231T140000
+DTEND;TZID=America/Sao_Paulo:20261231T152000
+SUMMARY:[Discursiva] Estudo de Caso #05 (BD Híbrido + Tuning + HA + Embed
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nPrática Deliberada — Método T-N-
+ A-C (Anti-Marcar-X).\nEstudo de Caso #05 (BD Híbrido + Tuning + HA + Emb
+ eddings) — 65 min
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Estudo de Caso #05 (BD Híbri
+ do + Tuning + HA + Embed
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-020@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270101T080000
+DTEND;TZID=America/Sao_Paulo:20270101T085000
+SUMMARY:[Anki] Anki SM-2 (tarde leve): DevOps & Entrega
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nProtocolo 50/10 — Revisão Espaça
+ da SM-2.\nAnki SM-2 (tarde leve): DevOps & Entrega
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2 (tarde leve): DevOps & En
+ trega
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-021@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270101T090000
+DTEND;TZID=America/Sao_Paulo:20270101T114000
+SUMMARY:[Peso 2] CI/CD\, Git Flow vs Trunk-Based\, Docker\, Kubernetes (Pro
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nFoco: Conhecimentos Específicos (Pe
+ so 2).\nUse blocos Pomodoro 50/10.\nCI/CD\, Git Flow vs Trunk-Based\, Doc
+ ker\, Kubernetes (Probes/Secrets)\, OpenTelemetry\, DORA
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] CI/CD\, Git Flow vs Trunk-Based\,
+  Docker\, Kubernetes (Pro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-022@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270101T140000
+DTEND;TZID=America/Sao_Paulo:20270101T152000
+SUMMARY:[Discursiva] Releitura ativa + reescrita do pior parágrafo dos Ca
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nPrática Deliberada — Método T-N-
+ A-C (Anti-Marcar-X).\nReleitura ativa + reescrita do pior parágrafo dos 
+ Casos #01–#05
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Releitura ativa + reescrita d
+ o pior parágrafo dos Ca
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-023@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270101T183000
+DTEND;TZID=America/Sao_Paulo:20270101T194000
+SUMMARY:[Revisão] Revisão leve de flashcards vencidos
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nFechamento diário e consolidação 
+ pré-sono.\nRevisão leve de flashcards vencidos
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Revisão leve de flashcards ven
+ cidos
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-024@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270102T080000
+DTEND;TZID=America/Sao_Paulo:20270102T085000
+SUMMARY:[Anki] Anki SM-2: SO\, Redes e Nuvem
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nProtocolo 50/10 — Revisão Espaça
+ da SM-2.\nAnki SM-2: SO\, Redes e Nuvem
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: SO\, Redes e Nuvem
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-025@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270102T090000
+DTEND;TZID=America/Sao_Paulo:20270102T114000
+SUMMARY:[Peso 2] PowerShell\, AD/LDAP/Kerberos\, HTTP/2 vs HTTP/3\, Proxy/W
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nFoco: Conhecimentos Específicos (Pe
+ so 2).\nUse blocos Pomodoro 50/10.\nPowerShell\, AD/LDAP/Kerberos\, HTTP/
+ 2 vs HTTP/3\, Proxy/WAF/IDS/IPS\, Nuvem Híbrida/FinOps
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] PowerShell\, AD/LDAP/Kerberos\, H
+ TTP/2 vs HTTP/3\, Proxy/W
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-026@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270102T140000
+DTEND;TZID=America/Sao_Paulo:20270102T152000
+SUMMARY:[Discursiva] Estudo de Caso #06 (APIs REST/GraphQL\, OWASP e DevSe
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nPrática Deliberada — Método T-N-
+ A-C (Anti-Marcar-X).\nEstudo de Caso #06 (APIs REST/GraphQL\, OWASP e Dev
+ SecOps) — 65 min
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Estudo de Caso #06 (APIs REST
+ /GraphQL\, OWASP e DevSe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-027@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270102T183000
+DTEND;TZID=America/Sao_Paulo:20270102T194000
+SUMMARY:[Revisão] Caderno de Erros da semana + 2 questões Inglês Técnic
+ o
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nFechamento diário e consolidação 
+ pré-sono.\nCaderno de Erros da semana + 2 questões Inglês Técnico
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Caderno de Erros da semana + 2 
+ questões Inglês Técnico
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-028@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270103T080000
+DTEND;TZID=America/Sao_Paulo:20270103T085000
+SUMMARY:[Anki] Anki SM-2: Desenvolvimento de Sistemas
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nProtocolo 50/10 — Revisão Espaça
+ da SM-2.\nAnki SM-2: Desenvolvimento de Sistemas
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: Desenvolvimento de Siste
+ mas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-029@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270103T090000
+DTEND;TZID=America/Sao_Paulo:20270103T114000
+SUMMARY:[Peso 2] Big-O\, POO/Funcional\, Java\, Python\, TS/React/Node\, Gr
+ ap
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nFoco: Conhecimentos Específicos (Pe
+ so 2).\nUse blocos Pomodoro 50/10.\nBig-O\, POO/Funcional\, Java\, Python
+ \, TS/React/Node\, GraphQL\, REST\, OpenAPI\, Resiliência
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] Big-O\, POO/Funcional\, Java\, Py
+ thon\, TS/React/Node\, Grap
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-030@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270103T140000
+DTEND;TZID=America/Sao_Paulo:20270103T152000
+SUMMARY:[Discursiva] Estudo de Caso #07 (Lei Governo Digital 14.129 + ICP
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nPrática Deliberada — Método T-N-
+ A-C (Anti-Marcar-X).\nEstudo de Caso #07 (Lei Governo Digital 14.129 + IC
+ P-Brasil + ISO 38500) — 65 min
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Estudo de Caso #07 (Lei Gover
+ no Digital 14.129 + ICP
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-031@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270103T183000
+DTEND;TZID=America/Sao_Paulo:20270103T194000
+SUMMARY:[Revisão] Balanço da Fase 1: checar evolução no App PWA (meta 
+ ≥ 3
+DESCRIPTION:Fase 1 — Lacunas Peso 2\nFechamento diário e consolidação 
+ pré-sono.\nBalanço da Fase 1: checar evolução no App PWA (meta ≥ 35
+ /45 e Disc ≥ 74)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Balanço da Fase 1: checar evol
+ ução no App PWA (meta ≥ 3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-032@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270104T080000
+DTEND;TZID=America/Sao_Paulo:20270104T085000
+SUMMARY:[Anki] Anki SM-2: revisão diária (30 min)
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nProtocolo 50/10 — R
+ evisão Espaçada SM-2.\nAnki SM-2: revisão diária (30 min)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: revisão diária (30 min
+ )
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-033@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270104T090000
+DTEND;TZID=America/Sao_Paulo:20270104T114000
+SUMMARY:[Peso 2] SIMULADO #1 (45q Específicas Peso 2 cronometrado — 2h00
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFoco: Conhecimentos E
+ specíficos (Peso 2).\nUse blocos Pomodoro 50/10.\nSIMULADO #1 (45q Espec
+ íficas Peso 2 cronometrado — 2h00)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] SIMULADO #1 (45q Específicas Pes
+ o 2 cronometrado — 2h00
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-034@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270104T140000
+DTEND;TZID=America/Sao_Paulo:20270104T152000
+SUMMARY:[Discursiva] Estudo de Caso #08 (Infra Híbrida + AD/LDAP + Redes 
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nPrática Deliberada 
+ — Método T-N-A-C (Anti-Marcar-X).\nEstudo de Caso #08 (Infra Híbrida 
+ + AD/LDAP + Redes + IaC) — 65 min
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Estudo de Caso #08 (Infra Hí
+ brida + AD/LDAP + Redes 
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-035@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270104T183000
+DTEND;TZID=America/Sao_Paulo:20270104T194000
+SUMMARY:[Revisão] Correção cirúrgica do Simulado #1 + alimentar Caderno
+  d
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFechamento diário e 
+ consolidação pré-sono.\nCorreção cirúrgica do Simulado #1 + aliment
+ ar Caderno de Erros
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Correção cirúrgica do Simula
+ do #1 + alimentar Caderno d
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-036@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270105T080000
+DTEND;TZID=America/Sao_Paulo:20270105T085000
+SUMMARY:[Anki] Anki SM-2: erros do Simulado #1
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nProtocolo 50/10 — R
+ evisão Espaçada SM-2.\nAnki SM-2: erros do Simulado #1
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: erros do Simulado #1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-037@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270105T090000
+DTEND;TZID=America/Sao_Paulo:20270105T114000
+SUMMARY:[Peso 2] Reforço nos 3 tópicos com menor % no Simulado #1 (2 blo
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFoco: Conhecimentos E
+ specíficos (Peso 2).\nUse blocos Pomodoro 50/10.\nReforço nos 3 tópico
+ s com menor % no Simulado #1 (2 blocos 50/10)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] Reforço nos 3 tópicos com menor
+  % no Simulado #1 (2 blo
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-038@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270105T140000
+DTEND;TZID=America/Sao_Paulo:20270105T152000
+SUMMARY:[Discursiva] Reescrever quesitos < 75% do Caso #08 + Espelho FCC
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nPrática Deliberada 
+ — Método T-N-A-C (Anti-Marcar-X).\nReescrever quesitos < 75% do Caso #
+ 08 + Espelho FCC
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Reescrever quesitos < 75% do 
+ Caso #08 + Espelho FCC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-039@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270105T183000
+DTEND;TZID=America/Sao_Paulo:20270105T194000
+SUMMARY:[Revisão] Leitura técnica de Inglês (15 min) + 25 cards Discursi
+ v
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFechamento diário e 
+ consolidação pré-sono.\nLeitura técnica de Inglês (15 min) + 25 card
+ s Discursiva
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Leitura técnica de Inglês (15
+  min) + 25 cards Discursiv
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-040@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270106T080000
+DTEND;TZID=America/Sao_Paulo:20270106T085000
+SUMMARY:[Anki] Anki SM-2: revisões D+7/D+14
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nProtocolo 50/10 — R
+ evisão Espaçada SM-2.\nAnki SM-2: revisões D+7/D+14
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: revisões D+7/D+14
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-041@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270106T090000
+DTEND;TZID=America/Sao_Paulo:20270106T114000
+SUMMARY:[Peso 2] Governança de TI (COBIT 2019 40 obj.\, ITIL v4\, ISO 3850
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFoco: Conhecimentos E
+ specíficos (Peso 2).\nUse blocos Pomodoro 50/10.\nGovernança de TI (COB
+ IT 2019 40 obj.\, ITIL v4\, ISO 38500:2024\, PMBOK 8ª ed.)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] Governança de TI (COBIT 2019 40 
+ obj.\, ITIL v4\, ISO 3850
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-042@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270106T140000
+DTEND;TZID=America/Sao_Paulo:20270106T152000
+SUMMARY:[Discursiva] Estudo de Caso #09 (PMBOK 8 + Scrum/Kanban + Requisi
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nPrática Deliberada 
+ — Método T-N-A-C (Anti-Marcar-X).\nEstudo de Caso #09 (PMBOK 8 + Scrum
+ /Kanban + Requisitos + Testes) — 65 min
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Estudo de Caso #09 (PMBOK 8 +
+  Scrum/Kanban + Requisi
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-043@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270106T183000
+DTEND;TZID=America/Sao_Paulo:20270106T194000
+SUMMARY:[Revisão] Simulado rápido Conhecimentos Gerais (25q — manter 22
+ –2
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFechamento diário e 
+ consolidação pré-sono.\nSimulado rápido Conhecimentos Gerais (25q —
+  manter 22–23/25!)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Simulado rápido Conhecimentos 
+ Gerais (25q — manter 22–2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-044@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270107T080000
+DTEND;TZID=America/Sao_Paulo:20270107T085000
+SUMMARY:[Anki] Anki SM-2: revisão diária (30 min)
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nProtocolo 50/10 — R
+ evisão Espaçada SM-2.\nAnki SM-2: revisão diária (30 min)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: revisão diária (30 min
+ )
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-045@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270107T090000
+DTEND;TZID=America/Sao_Paulo:20270107T114000
+SUMMARY:[Peso 2] SIMULADO #2 REALISTA (45q + Estudo de Caso #10 em 3h30 
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFoco: Conhecimentos E
+ specíficos (Peso 2).\nUse blocos Pomodoro 50/10.\nSIMULADO #2 REALISTA (
+ 45q + Estudo de Caso #10 em 3h30 contínuas!)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] SIMULADO #2 REALISTA (45q + Estud
+ o de Caso #10 em 3h30 
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-046@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270107T140000
+DTEND;TZID=America/Sao_Paulo:20270107T152000
+SUMMARY:[Discursiva] Estudo de Caso #10 (Eng. Software Assistida por IA e
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nPrática Deliberada 
+ — Método T-N-A-C (Anti-Marcar-X).\nEstudo de Caso #10 (Eng. Software A
+ ssistida por IA e Compliance) — dentro do simulado
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Estudo de Caso #10 (Eng. Soft
+ ware Assistida por IA e
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-047@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270107T183000
+DTEND;TZID=America/Sao_Paulo:20270107T194000
+SUMMARY:[Revisão] Autocorreção rigorosa (Espelho FCC + contagem de linha
+ s
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFechamento diário e 
+ consolidação pré-sono.\nAutocorreção rigorosa (Espelho FCC + contage
+ m de linhas + gramática)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Autocorreção rigorosa (Espelh
+ o FCC + contagem de linhas
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-048@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270108T080000
+DTEND;TZID=America/Sao_Paulo:20270108T085000
+SUMMARY:[Anki] Anki SM-2: revisões + novos cards de erros
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nProtocolo 50/10 — R
+ evisão Espaçada SM-2.\nAnki SM-2: revisões + novos cards de erros
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: revisões + novos cards 
+ de erros
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-049@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270108T090000
+DTEND;TZID=America/Sao_Paulo:20270108T114000
+SUMMARY:[Peso 2] Revisão ativa dos erros do Simulado #2 (foco em IA\, Seg
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFoco: Conhecimentos E
+ specíficos (Peso 2).\nUse blocos Pomodoro 50/10.\nRevisão ativa dos err
+ os do Simulado #2 (foco em IA\, Segurança\, BD e DevOps)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] Revisão ativa dos erros do Simul
+ ado #2 (foco em IA\, Seg
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-050@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270108T140000
+DTEND;TZID=America/Sao_Paulo:20270108T152000
+SUMMARY:[Discursiva] Análise das Resoluções TCE-GO + LC 205/2025 + PDTI 
+ 2
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nPrática Deliberada 
+ — Método T-N-A-C (Anti-Marcar-X).\nAnálise das Resoluções TCE-GO + 
+ LC 205/2025 + PDTI 2025–2026
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Análise das Resoluções TCE
+ -GO + LC 205/2025 + PDTI 2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-051@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270108T183000
+DTEND;TZID=America/Sao_Paulo:20270108T194000
+SUMMARY:[Revisão] Mapa Mental Legislação + Flashcards de Norma Culta FCC
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFechamento diário e 
+ consolidação pré-sono.\nMapa Mental Legislação + Flashcards de Norma
+  Culta FCC
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Mapa Mental Legislação + Flas
+ hcards de Norma Culta FCC
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-052@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270109T080000
+DTEND;TZID=America/Sao_Paulo:20270109T085000
+SUMMARY:[Anki] Anki SM-2: revisão diária (30 min)
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nProtocolo 50/10 — R
+ evisão Espaçada SM-2.\nAnki SM-2: revisão diária (30 min)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: revisão diária (30 min
+ )
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-053@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270109T090000
+DTEND;TZID=America/Sao_Paulo:20270109T114000
+SUMMARY:[Peso 2] Ciência de Dados\, ML/XAI (SHAP/LIME)\, RAG evals e Estat
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFoco: Conhecimentos E
+ specíficos (Peso 2).\nUse blocos Pomodoro 50/10.\nCiência de Dados\, ML
+ /XAI (SHAP/LIME)\, RAG evals e Estatística Aplicada
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] Ciência de Dados\, ML/XAI (SHAP/
+ LIME)\, RAG evals e Estat
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-054@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270109T140000
+DTEND;TZID=America/Sao_Paulo:20270109T152000
+SUMMARY:[Discursiva] Estudo de Caso #11 (Auditoria com ML\, Métricas\, Vi
+ és
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nPrática Deliberada 
+ — Método T-N-A-C (Anti-Marcar-X).\nEstudo de Caso #11 (Auditoria com M
+ L\, Métricas\, Viés e XAI) — 65 min
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Estudo de Caso #11 (Auditoria
+  com ML\, Métricas\, Viés
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-055@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270109T183000
+DTEND;TZID=America/Sao_Paulo:20270109T194000
+SUMMARY:[Revisão] Revisar todos os conectivos e aberturas T-N-A-C
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFechamento diário e 
+ consolidação pré-sono.\nRevisar todos os conectivos e aberturas T-N-A-
+ C
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Revisar todos os conectivos e a
+ berturas T-N-A-C
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-056@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270110T080000
+DTEND;TZID=America/Sao_Paulo:20270110T085000
+SUMMARY:[Anki] Anki SM-2: revisão pesada D+14
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nProtocolo 50/10 — R
+ evisão Espaçada SM-2.\nAnki SM-2: revisão pesada D+14
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: revisão pesada D+14
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-057@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270110T090000
+DTEND;TZID=America/Sao_Paulo:20270110T123000
+SUMMARY:[Peso 2] SIMULADO #3 COMPLETO — MODO DIA D (4h30 manhã: Gerais +
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFoco: Conhecimentos E
+ specíficos (Peso 2).\nUse blocos Pomodoro 50/10.\nSIMULADO #3 COMPLETO 
+ — MODO DIA D (4h30 manhã: Gerais + Específicas + Caso #12)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] SIMULADO #3 COMPLETO — MODO DIA
+  D (4h30 manhã: Gerais +
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-058@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270110T183000
+DTEND;TZID=America/Sao_Paulo:20270110T194000
+SUMMARY:[Revisão] Análise estatística no Simulador FCC do App (meta: ≥
+  38
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFechamento diário e 
+ consolidação pré-sono.\nAnálise estatística no Simulador FCC do App 
+ (meta: ≥ 38/45\, Disc ≥ 84)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Análise estatística no Simula
+ dor FCC do App (meta: ≥ 38
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-059@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270111T080000
+DTEND;TZID=America/Sao_Paulo:20270111T085000
+SUMMARY:[Anki] Anki SM-2: erros do Simulado #3
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nProtocolo 50/10 — R
+ evisão Espaçada SM-2.\nAnki SM-2: erros do Simulado #3
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: erros do Simulado #3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-060@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270111T090000
+DTEND;TZID=America/Sao_Paulo:20270111T114000
+SUMMARY:[Peso 2] Fechamento final das lacunas apontadas pelos 3 simulado
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFoco: Conhecimentos E
+ specíficos (Peso 2).\nUse blocos Pomodoro 50/10.\nFechamento final das l
+ acunas apontadas pelos 3 simulados
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] Fechamento final das lacunas apon
+ tadas pelos 3 simulado
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-061@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270111T140000
+DTEND;TZID=America/Sao_Paulo:20270111T152000
+SUMMARY:[Discursiva] Revisar os 3 melhores e os 3 piores casos escritos (
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nPrática Deliberada 
+ — Método T-N-A-C (Anti-Marcar-X).\nRevisar os 3 melhores e os 3 piores
+  casos escritos (estrutura e crase/vírgula)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Revisar os 3 melhores e os 3 
+ piores casos escritos (
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-062@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270111T183000
+DTEND;TZID=America/Sao_Paulo:20270111T194000
+SUMMARY:[Revisão] Consolidar folha-cola mental de normas/números
+DESCRIPTION:Fase 2 — Simulados & Choque Discursivo\nFechamento diário e 
+ consolidação pré-sono.\nConsolidar folha-cola mental de normas/número
+ s
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Consolidar folha-cola mental de
+  normas/números
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-063@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270112T080000
+DTEND;TZID=America/Sao_Paulo:20270112T085000
+SUMMARY:[Anki] Anki SM-2: revisões totais (45 min)
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nProtocolo 50
+ /10 — Revisão Espaçada SM-2.\nAnki SM-2: revisões totais (45 min)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: revisões totais (45 min
+ )
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-064@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270112T090000
+DTEND;TZID=America/Sao_Paulo:20270112T114000
+SUMMARY:[Peso 2] Revisão Expressa: IA/RAG + Sistemas Agentivos/MCP + Ban
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nFoco: Conhec
+ imentos Específicos (Peso 2).\nUse blocos Pomodoro 50/10.\nRevisão Expr
+ essa: IA/RAG + Sistemas Agentivos/MCP + Banco Vetorial
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] Revisão Expressa: IA/RAG + Siste
+ mas Agentivos/MCP + Ban
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-065@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270112T140000
+DTEND;TZID=America/Sao_Paulo:20270112T152000
+SUMMARY:[Discursiva] Mini-treino Discursiva (1 quesito de 10 linhas crono
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nPrática Del
+ iberada — Método T-N-A-C (Anti-Marcar-X).\nMini-treino Discursiva (1 q
+ uesito de 10 linhas cronometrado em 20 min)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Mini-treino Discursiva (1 que
+ sito de 10 linhas crono
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-066@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270112T183000
+DTEND;TZID=America/Sao_Paulo:20270112T194000
+SUMMARY:[Revisão] Caderno de Erros — rodar só questões erradas anterio
+ rme
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nFechamento d
+ iário e consolidação pré-sono.\nCaderno de Erros — rodar só quest
+ ões erradas anteriormente
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Caderno de Erros — rodar só 
+ questões erradas anteriorme
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-067@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270113T080000
+DTEND;TZID=America/Sao_Paulo:20270113T085000
+SUMMARY:[Anki] Anki SM-2: revisões totais (45 min)
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nProtocolo 50
+ /10 — Revisão Espaçada SM-2.\nAnki SM-2: revisões totais (45 min)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: revisões totais (45 min
+ )
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-068@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270113T090000
+DTEND;TZID=America/Sao_Paulo:20270113T114000
+SUMMARY:[Peso 2] Revisão Expressa: Segurança (OWASP\, Zero Trust\, ISO 27
+ 0
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nFoco: Conhec
+ imentos Específicos (Peso 2).\nUse blocos Pomodoro 50/10.\nRevisão Expr
+ essa: Segurança (OWASP\, Zero Trust\, ISO 27001/27002) + LGPD + RA 17/20
+ 24
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] Revisão Expressa: Segurança (OW
+ ASP\, Zero Trust\, ISO 270
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-069@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270113T140000
+DTEND;TZID=America/Sao_Paulo:20270113T152000
+SUMMARY:[Discursiva] Mini-treino Discursiva (Incidentes / Lei 14.133 — 20
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nPrática Del
+ iberada — Método T-N-A-C (Anti-Marcar-X).\nMini-treino Discursiva (Inc
+ identes / Lei 14.133 — 20 min)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Mini-treino Discursiva (Incid
+ entes / Lei 14.133 — 20
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-070@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270113T183000
+DTEND;TZID=America/Sao_Paulo:20270113T194000
+SUMMARY:[Revisão] Revisão rápida de Conhecimentos Gerais (Português FCC
+  +
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nFechamento d
+ iário e consolidação pré-sono.\nRevisão rápida de Conhecimentos Ger
+ ais (Português FCC + Leg. Institucional)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Revisão rápida de Conheciment
+ os Gerais (Português FCC +
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-071@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270114T080000
+DTEND;TZID=America/Sao_Paulo:20270114T085000
+SUMMARY:[Anki] Anki SM-2: revisões totais (45 min)
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nProtocolo 50
+ /10 — Revisão Espaçada SM-2.\nAnki SM-2: revisões totais (45 min)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: revisões totais (45 min
+ )
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-072@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270114T090000
+DTEND;TZID=America/Sao_Paulo:20270114T114000
+SUMMARY:[Peso 2] Revisão Expressa: DevOps (K8s\, CI/CD\, Observabilidade) 
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nFoco: Conhec
+ imentos Específicos (Peso 2).\nUse blocos Pomodoro 50/10.\nRevisão Expr
+ essa: DevOps (K8s\, CI/CD\, Observabilidade) + Redes (HTTP/3\, AD/Kerbero
+ s)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] Revisão Expressa: DevOps (K8s\, 
+ CI/CD\, Observabilidade) 
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-073@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270114T140000
+DTEND;TZID=America/Sao_Paulo:20270114T152000
+SUMMARY:[Discursiva] Reescrita rápida de 1 Estudo de Caso inédito / revis
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nPrática Del
+ iberada — Método T-N-A-C (Anti-Marcar-X).\nReescrita rápida de 1 Estu
+ do de Caso inédito / revisão de espelhos (55 min)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Reescrita rápida de 1 Estudo
+  de Caso inédito / revis
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-074@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270114T183000
+DTEND;TZID=America/Sao_Paulo:20270114T194000
+SUMMARY:[Revisão] Reforçar pegadinhas clássicas FCC (sigma/pi\, include/
+ ex
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nFechamento d
+ iário e consolidação pré-sono.\nReforçar pegadinhas clássicas FCC (
+ sigma/pi\, include/extend\, RPO/RTO)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Reforçar pegadinhas clássicas
+  FCC (sigma/pi\, include/ex
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-075@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270115T080000
+DTEND;TZID=America/Sao_Paulo:20270115T085000
+SUMMARY:[Anki] Anki SM-2: só cards difíceis/erros
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nProtocolo 50
+ /10 — Revisão Espaçada SM-2.\nAnki SM-2: só cards difíceis/erros
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki SM-2: só cards difíceis/erro
+ s
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-076@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270115T090000
+DTEND;TZID=America/Sao_Paulo:20270115T114000
+SUMMARY:[Peso 2] Revisão Expressa: COBIT 2019 (40 obj.)\, ITIL v4\, ISO 38
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nFoco: Conhec
+ imentos Específicos (Peso 2).\nUse blocos Pomodoro 50/10.\nRevisão Expr
+ essa: COBIT 2019 (40 obj.)\, ITIL v4\, ISO 38500:2024\, PMBOK 8\, Lei 14.
+ 129
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] Revisão Expressa: COBIT 2019 (40
+  obj.)\, ITIL v4\, ISO 38
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-077@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270115T140000
+DTEND;TZID=America/Sao_Paulo:20270115T152000
+SUMMARY:[Discursiva] Revisão dos Mapas Mentais (8 mapas em voz alta — ac
+ t
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nPrática Del
+ iberada — Método T-N-A-C (Anti-Marcar-X).\nRevisão dos Mapas Mentais 
+ (8 mapas em voz alta — active recall)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Discursiva] Revisão dos Mapas Mentais (8
+  mapas em voz alta — act
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-078@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270115T183000
+DTEND;TZID=America/Sao_Paulo:20270115T194000
+SUMMARY:[Revisão] Checklist de documentos/caneta preta transparente/logís
+DESCRIPTION:Fase 3 — Revisão Espaçada de Alta Incidência\nFechamento d
+ iário e consolidação pré-sono.\nChecklist de documentos/caneta preta 
+ transparente/logística em Goiânia
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Revisão] Checklist de documentos/caneta 
+ preta transparente/logís
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-079@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270116T080000
+DTEND;TZID=America/Sao_Paulo:20270116T085000
+SUMMARY:[Anki] Anki LEVE (máx. 30 min — só cards fáceis/normativos)
+DESCRIPTION:Véspera — Tapering Cognitivo\nProtocolo 50/10 — Revisão E
+ spaçada SM-2.\nAnki LEVE (máx. 30 min — só cards fáceis/normativos)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Anki] Anki LEVE (máx. 30 min — só car
+ ds fáceis/normativos)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-080@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270116T090000
+DTEND;TZID=America/Sao_Paulo:20270116T114000
+SUMMARY:[Peso 2] Leitura leve dos 4 esqueletos T-N-A-C e do quarteto TCE
+DESCRIPTION:Véspera — Tapering Cognitivo\nFoco: Conhecimentos Específic
+ os (Peso 2).\nUse blocos Pomodoro 50/10.\nLeitura leve dos 4 esqueletos T
+ -N-A-C e do quarteto TCE-GO (13/16\, 14/24\, 17/24\, 14/25)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Peso 2] Leitura leve dos 4 esqueletos T-N
+ -A-C e do quarteto TCE
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-081@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270116T133000
+DTEND;TZID=America/Sao_Paulo:20270116T150000
+SUMMARY:[Véspera] Revisão Leve + Parada às 15h
+DESCRIPTION:Véspera — Tapering Cognitivo\nPARAR ESTUDOS ÀS 15H — desc
+ anso\, hidratação e sono cedo!\nDormir cedo (≥ 7h30–8h consolidam m
+ emória procedural e foco)
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: [Véspera] Revisão Leve + Parada às 15h
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:tce-go-2027-082@antigravity.local
+DTSTAMP:20261227T031509Z
+DTSTART;TZID=America/Sao_Paulo:20270117T064500
+DTEND;TZID=America/Sao_Paulo:20270117T130000
+SUMMARY:DIA D — Prova TCE-GO TI (FCC) — Chegada e Checklist
+DESCRIPTION:PROVA TCE-GO — Técnico de Controle Externo (TI) — FCC\n•
+  Duração: 4h30 unificadas (70 objetivas + 1 Estudo de Caso).\n• Gest
+ ão de tempo: 10 min leitura do caso → 2h10 objetivas (foco Peso 2!) 
+ → 65 min rascunho + texto definitivo (25–30 linhas) → 30 min cartã
+ o-resposta → 35 min revisão.\n• Levar: documento oficial com foto\, 
+ caneta esferográfica transparente preta\, água sem rótulo\, lanche lev
+ e.\n• Conferir local e horário exato de abertura dos portões no cart
+ ão de convocação oficial da FCC!
+STATUS:CONFIRMED
+BEGIN:VALARM
+TRIGGER:-PT15M
+ACTION:DISPLAY
+DESCRIPTION:Iniciando em 15 min: DIA D — Prova TCE-GO TI (FCC) — Chegad
+ a e Checklist
+END:VALARM
+END:VEVENT
+END:VCALENDAR

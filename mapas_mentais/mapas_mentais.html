@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapas Mentais Interativos — TCE-GO TI 2027 (FCC)</title>
+<style>
+  :root {
+    --bg:#0b1120; --panel:#111827; --card:#172033; --border:#26324a;
+    --text:#e5e7eb; --muted:#94a3b8; --accent:#38bdf8; --gold:#fbbf24; --green:#22c55e;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:'Segoe UI',Inter,sans-serif; background:var(--bg); color:var(--text); }
+  header { padding:18px 24px; border-bottom:1px solid var(--border); background:#0f172a; position:sticky; top:0; z-index:10; display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; }
+  h1 { margin:0; font-size:20px; color:var(--accent); }
+  .controls { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  input[type=search] { background:var(--card); border:1px solid var(--border); color:var(--text); padding:8px 12px; border-radius:8px; min-width:230px; }
+  button { background:var(--card); color:var(--text); border:1px solid var(--border); padding:8px 12px; border-radius:8px; cursor:pointer; font-weight:600; }
+  button:hover { border-color:var(--accent); color:var(--accent); }
+  main { max-width:1280px; margin:0 auto; padding:22px; display:grid; grid-template-columns:repeat(auto-fit, minmax(360px, 1fr)); gap:18px; }
+  .map-card { background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:16px; }
+  .map-header { display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border); padding-bottom:10px; margin-bottom:12px; }
+  .map-title { font-weight:700; font-size:16px; color:#f8fafc; }
+  .pill { font-size:11px; font-weight:700; background:rgba(56,189,248,.16); color:var(--accent); padding:3px 9px; border-radius:999px; border:1px solid rgba(56,189,248,.35); }
+  details { margin:6px 0; background:var(--card); border:1px solid var(--border); border-radius:9px; padding:6px 10px; }
+  summary { cursor:pointer; font-weight:600; color:#dbeafe; outline:none; list-style:none; }
+  summary::before { content:"▸ "; color:var(--gold); }
+  details[open] > summary::before { content:"▾ "; color:var(--green); }
+  ul { margin:8px 0 4px 16px; padding:0; color:#cbd5e1; font-size:13.5px; line-height:1.5; }
+  li { margin-bottom:4px; }
+  .highlight { background:rgba(251,191,36,.32); border-radius:3px; padding:0 2px; }
+  .hidden { display:none !important; }
+  footer { text-align:center; color:var(--muted); font-size:12px; padding:18px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Mapas Mentais Interativos — TCE-GO TI 2027 (FCC)</h1>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Buscar termo (ex.: RAG, 17/2024, COBIT)...">
+    <button onclick="toggleAll(true)">Expandir tudo</button>
+    <button onclick="toggleAll(false)">Recolher tudo</button>
+  </div>
+</header>
+<main id="grid"></main>
+<footer>100% offline • Active Recall: recolha tudo, escolha um ramo e explique no formato T-N-A-C antes de abrir.</footer>
+<script>
+const MAPS = [
+  {title:"1. IA, Ciência de Dados & Agentivos", badge:"9q (20% Esp.)", nodes:[
+    ["Machine Learning",["Supervisionado: Classificação / Regressão","Não supervisionado: Clustering (K-Means/DBSCAN), PCA","Reforço: Recompensa / RLHF","Desbalanceamento: Recall, Precision, F1, AUC-PR (NÃO só Acurácia)","Overfitting (variância: L1/L2, dropout) vs Underfitting (viés)","Data leakage: scaler só após split; série temporal = split temporal","Bagging (Random Forest → variância) vs Boosting (XGBoost → viés)"]],
+    ["IA Generativa & RAG",["Transformer: Self-Attention O(n²), BERT (encoder), GPT (decoder)","RAG: Ingestão → Chunking → Embeddings → Vetorial + ACL → Grounding","RAG (dados dinâmicos/citação) vs Fine-Tuning (estilo/pesos) vs Prompt","Temperature baixa (precisão) • Top-p (nucleus sampling)","Evals: Recall@k, MRR, NDCG + Faithfulness/Groundedness"]],
+    ["Eng. SW Assistida por IA & MCP",["Intent-Based Programming: intenção + restrições + validação humana","Prompt Eng. (instrução) vs Context Eng. (toda a janela + poda de ruído)","MCP: JSON-RPC cliente-servidor (Resources, Tools, Prompts)","Prompt Injection Indireta (OWASP LLM01) → sandbox, allowlist, HITL","Codebase RAG por AST • Risco slopsquatting / Shadow AI • Evals + SAST/SCA"]],
+    ["Ética, XAI & LGPD",["LIME (local) vs SHAP (Shapley, local e global)","LGPD Art. 20: revisão de decisão unicamente automatizada","Human-in-the-loop para decisões administrativas/controle externo"]]
+  ]},
+  {title:"2. Segurança da Informação & Incidentes", badge:"4q + Discursiva", nodes:[
+    ["CIDAN & Criptografia",["Confidencialidade (AES/RSA), Integridade (SHA-256), Disponibilidade (HA/Backup)","Autenticidade & Não Repúdio (assinatura digital com chave privada)","Envelope Digital: dados com AES efêmera + chave cifrada com RSA/ECC pública do destino"]],
+    ["Zero Trust & Identidade",["NIST SP 800-207: verify explicitly, least privilege, assume breach, microssegmentação","OAuth 2.0 (autorização) + OIDC (autenticação) + JWT (JWS = Base64URL assinado, NÃO cifrado!)","MFA: saber + ter + ser (FIDO2 resistente a phishing)"]],
+    ["OWASP Top 10 & DevSecOps",["A01 Broken Access Control / BOLA (validar ownership no backend)","SQLi → prepared statements | XSS → encoding + CSP | CSRF → SameSite/token","Shift-Left: Secret Scan + SAST + SCA/SBOM + Image Scan + DAST","Pentest (Black/Gray/White Box) com escopo/RoE autorizado"]],
+    ["ISO 27000 & Ransomware",["27001 (certificável SGSI) | 27002:2022 (93 controles/4 temas) | 27005 (riscos) | 27701 (privacidade)","NIST 800-61: Preparação → Detecção/Análise → Contenção/Erradicação/Recuperação → Pós-Incidente","RPO (perda de dados) vs RTO (indisponibilidade) • Backup 3-2-1-1-0 (1 imutável/air-gapped)"]]
+  ]},
+  {title:"3. Legislação Aplicada à TI & TCE-GO", badge:"4q + Discursiva", nodes:[
+    ["Quarteto Normativo TCE-GO",["RN nº 13/2016 → CETI (Comitê Estratégico de TI)","RA nº 14/2024 → Política de Governança Organizacional","RA nº 17/2024 → PSI / SGSI vigente (revogou RA nº 11/2022!)","RA nº 14/2025 → Diretoria de TI e unidades vinculadas","LC Estadual nº 205/2025 + PDTI 2025–2026"]],
+    ["LGPD (Lei 13.709/2018)",["Art. 6º: Finalidade, Adequação, Necessidade, Segurança, Prevenção, Accountability","Art. 23: Poder Público (finalidade pública + DPO; dispensa consentimento em obrigação legal)","Art. 48: comunicar incidente relevante à ANPD e ao titular","Anonimização irreversível (fora) vs Pseudonimização (DENTRO da LGPD)"]],
+    ["Lei nº 14.133/2021 (TIC)",["Art. 18: DFD → ETP → TR → Mapa de Riscos","SLAs/ANS e pagamento por resultado (vedado homem-hora cego)","Anti lock-in: padrões abertos, portabilidade, plano de transição, titularidade do código","Pregão: menor preço/maior desconto (NÃO técnica e preço!)"]],
+    ["Governo Digital & ICP-Brasil",["Lei nº 14.129/2021 + ENGD: interoperabilidade, once-only, dados abertos + presencial","Lei 14.063/2020: Simples, Avançada, Qualificada (ICP-Brasil)","ICP-Brasil: AR (identifica/valida) | AC (emite/revoga) | LCR/OCSP (consulta revogação)"]]
+  ]},
+  {title:"4. Engenharia de Software & Dev", badge:"9q (20% Esp.)", nodes:[
+    ["Desenvolvimento (5q)",["Big-O: Busca Binária O(log n) | Hash médio O(1) | Merge Sort O(n log n) estável","Java: Checked vs RuntimeException; Error/Exception < Throwable; equals→hashCode","Python: yield (lazy O(1) memória), dict/set exigem hashables","TS: unknown > any | Node Event Loop: microtasks > setTimeout | React useEffect/useMemo","REST (safe: GET/HEAD/OPTIONS; idempotentes: +PUT/DELETE) | GraphQL (N+1) | WebSocket (full-duplex)","401 = não autenticado | 403 = sem autorização | Refatoração = sem mudar comportamento"]],
+    ["Arquitetura & Design",["Camadas vs SOA (ESB) vs Microsserviços (db per service, Strangler Fig) vs EDA (brokers)","SOLID (SRP, OCP, LSP, ISP, DIP) + DRY/KISS/YAGNI • Alta coesão, baixo acoplamento","GoF: Singleton/Factory/Builder | Adapter/Facade/Decorator | Observer/Strategy","ISO 25010: Disponibilidade = MTBF / (MTBF + MTTR)"]],
+    ["Ágil, Modelagem & Testes",["Scrum: Review (produto) vs Retrospective (processo); DoD global vs Critério por item","Kanban: fluxo contínuo + limite WIP | XP: TDD, pair programming, refatoração","UML: <<include>> Base→Inc (obrigatório) | <<extend>> Ext→Base (opcional) | Composição = losango cheio","BPMN: XOR (X=1) | AND (+=todos sem condição) | OR (O=1+)","Pirâmide: Unitário → Integração → E2E • Valor limite (caixa preta) • Estático (SAST/inspeção)"]]
+  ]},
+  {title:"5. Banco de Dados & Vetorial", badge:"4q", nodes:[
+    ["Modelagem, SQL & Álgebra",["1FN (atômico) → 2FN (sem dep. parcial) → 3FN (sem dep. transitiva) → BCNF","WHERE (linhas) vs HAVING (grupos) | UNION vs UNION ALL (rápido) | NULL → IS NULL","Álgebra: σ (linhas) | π (colunas) | ⋈ (junção)","View (lógica) vs Materialized View (física + REFRESH) | DELETE vs TRUNCATE vs DROP"]],
+    ["ACID, Tuning & SGBDs",["PostgreSQL: MVCC, Read Committed, Autovacuum, WAL, pgvector","Oracle: Undo, Redo, RAC, Data Guard","Índices: B-Tree (não acelera '%termo%'), Hash (=), GIN (JSONB/trgm), GiST","Replicação síncrona (RPO=0) vs assíncrona ≠ Backup (DELETE replica!)"]],
+    ["NoSQL & Bancos Vetoriais",["CAP: em Partição (P) escolhe-se CP ou AP","MongoDB (documentos) | Redis (chave-valor RAM) | Cassandra (colunas) | Neo4j (grafos/fraude)","Embeddings + similaridade cosseno + ANN: HNSW (grafo/alta precisão) e IVF (clusters)"]]
+  ]},
+  {title:"6. SO, Redes & Nuvem", badge:"5q", nodes:[
+    ["SO, AD & Containers",["Processo (memória isolada) vs Thread • Deadlock: quebrar 1 das 4 condições de Coffman","PowerShell: pipeline de objetos .NET ($_), Verbo-Substantivo","AD DS | LDAP 389 / LDAPS 636 | Kerberos 88 (tickets + NTP < 5 min)","VM (hypervisor + SO convidado) vs Container (kernel compartilhado: namespaces/cgroups)"]],
+    ["Redes & Perímetro",["TCP (confiável) vs UDP | HTTP/2 (TCP, HoL transp.) vs HTTP/3 (QUIC/UDP, sem HoL)","CIDR: /26=62 | /27=30 | /28=14 hosts utilizáveis","Forward Proxy (cliente) | Reverse Proxy (servidor) | LB (L4/L7) | WAF (L7)","IDS (passivo/alerta) vs IPS (inline/bloqueia) | DNSSEC (assina, não cifra) | TLS 1.3 / mTLS"]],
+    ["Nuvem Híbrida & FinOps",["IaaS / PaaS / SaaS → Dados, IAM e LGPD permanecem SEMPRE com o órgão","VPN IPsec / Link Dedicado + Federação SSO (SAML/OIDC) + FinOps (tagging, budgets, right-sizing)"]]
+  ]},
+  {title:"7. DevOps, K8s & Observabilidade", badge:"4q", nodes:[
+    ["Git & CI/CD",["Git Flow vs Trunk-Based + Feature Flags","CI → Continuous Delivery (gate manual) → Continuous Deployment (auto)","git revert (seguro em main) vs reset --hard | Nunca rebase em branch pública","Deploy: Rolling | Blue-Green (rollback instantâneo, 2x custo) | Canary (ex.: 5%)"]],
+    ["Docker, K8s & IaC",["Dockerfile multi-stage • CMD (sobrescrevível) vs ENTRYPOINT • Volumes","K8s: Pod, Deployment, Service, Ingress, ConfigMap, Secret (= Base64! Exige KMS/RBAC)","Probes: Readiness (tráfego, não mata) vs Liveness (reinicia!) vs Startup","IaC declarativa (Terraform/OpenTofu) = idempotente, versionada em Git, sem drift"]],
+    ["Observabilidade & DORA",["Métricas (Prometheus) + Logs estruturados + Traces distribuídos (trace_id) via OpenTelemetry","DORA Velocidade: Deployment Frequency + Lead Time for Changes","DORA Estabilidade: Change Failure Rate + Time to Restore Service (MTTR)"]]
+  ]},
+  {title:"8. Governança de TI", badge:"4q", nodes:[
+    ["COBIT 2019",["40 objetivos: 5 Governança (EDM) + 35 Gestão (APO 14, BAI 11, DSS 6, MEA 4)","Tríade de Valor: Realização de Benefícios + Otimização de Riscos + Otimização de Recursos","Fatores de Design (Design Factors) para customização contextual"]],
+    ["ITIL v4",["SVS + 4 Dimensões + 34 Práticas (14 gerais, 17 serviço, 3 técnica) + 7 Princípios","Incidente (restaurar rápido) ≠ Problema (causa raiz/KEDB) ≠ Requisição (rotina)","Mudança: Padrão (pré-aprovada), Normal (avaliação/CAB), Emergencial (+ PIR)","SLA (cliente) ≥ suportado por OLA (interno) e UC (fornecedor externo)"]],
+    ["ISO 38500:2024 & PMBOK 8",["ISO/IEC 38500:2024: EDM para alta direção (IA, nuvem, dados, resiliência, sustentabilidade)","PMBOK 8ª ed.: entrega de valor, princípios, domínios, tailoring e modelos híbridos/ágeis"]]
+  ]}
+];
+
+const grid = document.getElementById('grid');
+function render(filter='') {
+  const f = filter.trim().toLowerCase();
+  grid.innerHTML = '';
+  MAPS.forEach(m => {
+    const card = document.createElement('section');
+    card.className = 'map-card';
+    let anyMatch = !f || m.title.toLowerCase().includes(f);
+    const bodyHtml = m.nodes.map(([branch, items]) => {
+      const matchedItems = items.filter(it => !f || it.toLowerCase().includes(f) || branch.toLowerCase().includes(f) || m.title.toLowerCase().includes(f));
+      if (matchedItems.length) anyMatch = true;
+      const showItems = f ? matchedItems : items;
+      if (!showItems.length) return '';
+      const lis = showItems.map(it => {
+        const safe = it.replace(/</g,'&lt;').replace(/>/g,'&gt;');
+        const hi = f ? safe.replace(new RegExp(f.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'), x => `<span class="highlight">${x}</span>`) : safe;
+        return `<li>${hi}</li>`;
+      }).join('');
+      return `<details ${f ? 'open' : 'open'}><summary>${branch}</summary><ul>${lis}</ul></details>`;
+    }).join('');
+    if (!anyMatch) return;
+    card.innerHTML = `<div class="map-header"><div class="map-title">${m.title}</div><span class="pill">${m.badge}</span></div>${bodyHtml}`;
+    grid.appendChild(card);
+  });
+}
+function toggleAll(open) {
+  document.querySelectorAll('details').forEach(d => d.open = open);
+}
+document.getElementById('q').addEventListener('input', e => render(e.target.value));
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="100%" role="img" aria-label="Probabilidades Monte Carlo de Top 48 e Top 10 por perfil">
+<defs>
+  <linearGradient id="bgGrad2" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0b1220"/>
+    <stop offset="100%" stop-color="#111b2e"/>
+  </linearGradient>
+</defs>
+<rect width="980" height="560" rx="14" fill="url(#bgGrad2)"/>
+<rect x="74" y="96" width="864" height="336" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+<text x="74" y="38" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700">Probabilidade de Aprovação — Monte Carlo (N = 100.000 por perfil)</text>
+<text x="74" y="62" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.6">Média ponderada FCC (25% Difícil, 50% Média, 25% Fácil) • Barras: faixa mín.–máx. entre regimes • Abstenção 30%</text>
+<rect x="74" y="72" width="14" height="12" rx="2" fill="#38bdf8"/>
+<text x="94" y="82" fill="#e2e8f0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5">P(Top 48) — Discursiva corrigida</text>
+<rect x="314" y="72" width="14" height="12" rx="2" fill="#34d399"/>
+<text x="334" y="82" fill="#e2e8f0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5">P(Top 10) — Vagas imediatas (S_obj + 1,0×Disc)</text>
+<line x1="649" y1="78" x2="669" y2="78" stroke="#f8fafc" stroke-width="2"/>
+<circle cx="659" cy="78" r="2.6" fill="#f8fafc"/>
+<text x="677" y="82" fill="#e2e8f0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5">Faixa Fácil ↔ Difícil</text>
+<line x1="74" y1="432.0" x2="938" y2="432.0" stroke="#1e293b" stroke-width="1"/>
+<text x="64" y="436.0" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end">0%</text>
+<line x1="74" y1="364.8" x2="938" y2="364.8" stroke="#1e293b" stroke-width="1"/>
+<text x="64" y="368.8" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end">20%</text>
+<line x1="74" y1="297.6" x2="938" y2="297.6" stroke="#1e293b" stroke-width="1"/>
+<text x="64" y="301.6" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end">40%</text>
+<line x1="74" y1="230.4" x2="938" y2="230.4" stroke="#1e293b" stroke-width="1"/>
+<text x="64" y="234.4" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end">60%</text>
+<line x1="74" y1="163.2" x2="938" y2="163.2" stroke="#1e293b" stroke-width="1"/>
+<text x="64" y="167.2" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end">80%</text>
+<line x1="74" y1="96.0" x2="938" y2="96.0" stroke="#1e293b" stroke-width="1"/>
+<text x="64" y="100.0" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end">100%</text>
+<rect x="117.0" y="390.5" width="54.0" height="41.5" rx="4" fill="#38bdf8" opacity="0.92"/>
+<line x1="144.0" y1="431.8" x2="144.0" y2="295.7" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="137.0" y1="431.8" x2="151.0" y2="431.8" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="137.0" y1="295.7" x2="151.0" y2="295.7" stroke="#e2e8f0" stroke-width="2"/>
+<text x="144.0" y="287.7" fill="#38bdf8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">12.4%</text>
+<rect x="193.0" y="431.9" width="54.0" height="2.0" rx="4" fill="#34d399" opacity="0.92"/>
+<line x1="220.0" y1="432.0" x2="220.0" y2="431.7" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="213.0" y1="432.0" x2="227.0" y2="432.0" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="213.0" y1="431.7" x2="227.0" y2="431.7" stroke="#e2e8f0" stroke-width="2"/>
+<text x="220.0" y="423.7" fill="#34d399" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">0.0%</text>
+<text x="182.0" y="456" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">Baseline Atual</text>
+<text x="182.0" y="474" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" text-anchor="middle">22,5G | 31,5E | 60D</text>
+<text x="182.0" y="492" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle">μ: 22.5G / 31.5E / 60.0D</text>
+<text x="182.0" y="508" fill="#a78bfa" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">P(Top 10 | Top 48) = 0.2%</text>
+<rect x="333.0" y="271.8" width="54.0" height="160.2" rx="4" fill="#38bdf8" opacity="0.92"/>
+<line x1="360.0" y1="411.8" x2="360.0" y2="123.3" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="353.0" y1="411.8" x2="367.0" y2="411.8" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="353.0" y1="123.3" x2="367.0" y2="123.3" stroke="#e2e8f0" stroke-width="2"/>
+<text x="360.0" y="115.3" fill="#38bdf8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">47.7%</text>
+<rect x="409.0" y="415.4" width="54.0" height="16.6" rx="4" fill="#34d399" opacity="0.92"/>
+<line x1="436.0" y1="431.7" x2="436.0" y2="379.2" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="429.0" y1="431.7" x2="443.0" y2="431.7" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="429.0" y1="379.2" x2="443.0" y2="379.2" stroke="#e2e8f0" stroke-width="2"/>
+<text x="436.0" y="371.2" fill="#34d399" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">4.9%</text>
+<text x="398.0" y="456" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">Conservador 4h/dia</text>
+<text x="398.0" y="474" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" text-anchor="middle">Protocolo Ótimo (4 EC)</text>
+<text x="398.0" y="492" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle">μ: 23.2G / 34.8E / 75.1D</text>
+<text x="398.0" y="508" fill="#a78bfa" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">P(Top 10 | Top 48) = 10.3%</text>
+<rect x="549.0" y="220.8" width="54.0" height="211.2" rx="4" fill="#38bdf8" opacity="0.92"/>
+<line x1="576.0" y1="380.9" x2="576.0" y2="102.7" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="569.0" y1="380.9" x2="583.0" y2="380.9" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="569.0" y1="102.7" x2="583.0" y2="102.7" stroke="#e2e8f0" stroke-width="2"/>
+<text x="576.0" y="110.0" fill="#38bdf8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">62.9%</text>
+<rect x="625.0" y="360.1" width="54.0" height="71.9" rx="4" fill="#34d399" opacity="0.92"/>
+<line x1="652.0" y1="427.3" x2="652.0" y2="248.9" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="645.0" y1="427.3" x2="659.0" y2="427.3" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="645.0" y1="248.9" x2="659.0" y2="248.9" stroke="#e2e8f0" stroke-width="2"/>
+<text x="652.0" y="240.9" fill="#34d399" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">21.4%</text>
+<text x="614.0" y="456" fill="#fbbf24" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">Base 6h/dia ★</text>
+<text x="614.0" y="474" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" text-anchor="middle">Protocolo Ótimo (8 EC)</text>
+<text x="614.0" y="492" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle">μ: 23.4G / 36.0E / 83.1D</text>
+<text x="614.0" y="508" fill="#a78bfa" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">P(Top 10 | Top 48) = 34.0%</text>
+<rect x="765.0" y="181.7" width="54.0" height="250.3" rx="4" fill="#38bdf8" opacity="0.92"/>
+<line x1="792.0" y1="336.3" x2="792.0" y2="97.4" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="785.0" y1="336.3" x2="799.0" y2="336.3" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="785.0" y1="97.4" x2="799.0" y2="97.4" stroke="#e2e8f0" stroke-width="2"/>
+<text x="792.0" y="110.0" fill="#38bdf8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">74.5%</text>
+<rect x="841.0" y="295.5" width="54.0" height="136.5" rx="4" fill="#34d399" opacity="0.92"/>
+<line x1="868.0" y1="412.2" x2="868.0" y2="156.7" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="861.0" y1="412.2" x2="875.0" y2="412.2" stroke="#e2e8f0" stroke-width="2"/>
+<line x1="861.0" y1="156.7" x2="875.0" y2="156.7" stroke="#e2e8f0" stroke-width="2"/>
+<text x="868.0" y="148.7" fill="#34d399" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">40.6%</text>
+<text x="830.0" y="456" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" text-anchor="middle">Intensivo 8h/dia</text>
+<text x="830.0" y="474" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.8" text-anchor="middle">Protocolo Ótimo (12 EC)</text>
+<text x="830.0" y="492" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle">μ: 23.6G / 36.9E / 87.3D</text>
+<text x="830.0" y="508" fill="#a78bfa" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" text-anchor="middle">P(Top 10 | Top 48) = 54.5%</text>
+<text x="24" y="264.0" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="middle" transform="rotate(-90 24 264.0)">Probabilidade estimada</text>
+<text x="74" y="546" fill="#64748b" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10">Nota: EC = Estudos de Caso corrigidos por rubrica | P(Top 10) = P(Top 48) × P(Top 10 | Top 48) verificado numericamente. Seed fixa = 42.</text>
+</svg>

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0ea5e9">
+  <title>TCE-GO TI 2027 — Command Center (PWA)</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <img src="./icon.svg" alt="TCE-GO TI 2027">
+      <div>
+        <h1>TCE-GO • TI 2027</h1>
+        <span>FCC • 22 Dias • Peso 2</span>
+      </div>
+    </div>
+
+    <div class="nav-list">
+      <button class="nav-btn active" data-tab="dashboard"><span class="nav-ico">📊</span>Command Center &amp; FCC</button>
+      <button class="nav-btn" data-tab="discursiva"><span class="nav-ico">✍️</span>Lab Estudo de Caso</button>
+      <button class="nav-btn" data-tab="questoes"><span class="nav-ico">🎯</span>Questões FCC (55)</button>
+      <button class="nav-btn" data-tab="flashcards"><span class="nav-ico">🧠</span>Flashcards SM-2 (160)</button>
+      <button class="nav-btn" data-tab="mapas"><span class="nav-ico">🗺️</span>Mapas &amp; Legislação</button>
+      <button class="nav-btn" data-tab="agenda"><span class="nav-ico">⏱️</span>Pomodoro &amp; 22 Dias</button>
+    </div>
+
+    <div class="countdown-box">
+      <div class="countdown-label">Contagem Regressiva • Dia D</div>
+      <div class="countdown-time" id="countdown">--d --:--:--</div>
+      <div class="countdown-sub">17/01/2027 • 08:00 (Manhã)</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <!-- TAB 1: DASHBOARD & SIMULADOR FCC -->
+    <section id="tab-dashboard" class="tab-panel active">
+      <div class="page-header">
+        <div>
+          <h2>Command Center — TCE-GO TI (FCC)</h2>
+          <p>Painel preditivo calibrado com 100.000 simulações Monte Carlo por regime • Edital nº 01/2026</p>
+        </div>
+        <div class="btn-row">
+          <button id="install-pwa-btn" class="btn primary sm" style="display:none;">📲 Instalar App</button>
+          <span class="badge amber">5.222 inscritos • 10 vagas</span>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <div class="kpi">
+          <div class="label">Conhec. Gerais (Peso 1)</div>
+          <div class="val">22–23<span style="font-size:15px;color:var(--muted)">/25</span></div>
+          <div class="sub">88–92% • Manter estável</div>
+        </div>
+        <div class="kpi">
+          <div class="label">Específicas TI (Peso 2)</div>
+          <div class="val" id="kpi-esp">31,5→39<span style="font-size:15px;color:var(--muted)">/45</span></div>
+          <div class="sub sky">Alavanca #1 p/ Top 48</div>
+        </div>
+        <div class="kpi">
+          <div class="label">Estudo de Caso (0–100)</div>
+          <div class="val" id="kpi-disc">60→87</div>
+          <div class="sub warn">Alavanca #1 p/ Top 10 (68–70% var.)</div>
+        </div>
+        <div class="kpi">
+          <div class="label">Seu Progresso no App</div>
+          <div class="val" id="kpi-prog">0%</div>
+          <div class="sub" id="kpi-prog-sub">0 casos • 0q • 0 cards</div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Calculadora Interativa da Nota Padronizada FCC</h3>
+          <p style="color:var(--muted);font-size:12.5px;margin-top:0;">
+            Fórmula oficial (Item 9.4): <code>NP = ((A - μ) / σ) × 10 + 50</code> • <code>S_obj = 1×NP_G + 2×NP_E ≥ 150</code>
+          </p>
+
+          <div class="slider-row">
+            <label><span>Regime de Dificuldade da Prova</span></label>
+            <select id="sim-regime" style="width:100%;">
+              <option value="dificil">Difícil (μG=13,5 | μE=20,5 | ρ=0,55)</option>
+              <option value="media" selected>Média (μG=15,5 | μE=25,0 | ρ=0,45)</option>
+              <option value="facil">Fácil (μG=17,5 | μE=29,5 | ρ=0,35)</option>
+            </select>
+          </div>
+
+          <div class="slider-row">
+            <label><span>Conhecimentos Gerais (A_G)</span><strong id="sim-ag-val">23 / 25</strong></label>
+            <input id="sim-ag" type="range" min="10" max="25" step="1" value="23">
+          </div>
+          <div class="slider-row">
+            <label><span>Conhecimentos Específicos (A_E • Peso 2)</span><strong id="sim-ae-val">36 / 45</strong></label>
+            <input id="sim-ae" type="range" min="15" max="45" step="1" value="36">
+          </div>
+          <div class="slider-row">
+            <label><span>Estudo de Caso Discursivo (0–100)</span><strong id="sim-d-val">83 / 100</strong></label>
+            <input id="sim-d" type="range" min="30" max="100" step="1" value="83">
+          </div>
+
+          <div class="grid-4" style="grid-template-columns:repeat(3,1fr);margin-top:12px;margin-bottom:0;">
+            <div class="kpi"><div class="label">S_obj (mín. 150)</div><div class="val" id="sim-sobj" style="font-size:21px;">--</div><div class="sub sky" id="sim-pos-obj">Top --</div></div>
+            <div class="kpi"><div class="label">Nota Final (w=1,0)</div><div class="val" id="sim-nf" style="font-size:21px;">--</div><div class="sub" id="sim-corte10">Corte T10: --</div></div>
+            <div class="kpi"><div class="label">Status Estimado</div><div class="val" id="sim-status" style="font-size:17px;">--</div><div class="sub" id="sim-marg">Margem: --</div></div>
+          </div>
+          <div id="sim-sensibilidade" style="font-size:12px;color:var(--muted);margin-top:12px;"></div>
+        </div>
+
+        <div class="card">
+          <h3>Comparativo dos 4 Perfis (Monte Carlo Ponderado 25/50/25)</h3>
+          <div style="overflow-x:auto;">
+            <table id="tbl-perfis">
+              <thead>
+                <tr><th>Perfil</th><th>G / E / Disc</th><th>P(Top 48)</th><th>P(Top 10|48)</th><th>P(Top 10)</th></tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <div class="svg-frame" style="margin-top:14px;">
+            <img src="./assets/monte_carlo_probabilidades.svg" alt="Probabilidades Monte Carlo">
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Retenção de Memória em 22 Dias (5 Métodos)</h3>
+          <div class="svg-frame"><img src="./assets/curva_retencao_metodos.svg" alt="Curva de Retenção por Método"></div>
+        </div>
+        <div class="card">
+          <h3>Curvas de Meta: Específicas vs. Estudo de Caso (Top 10)</h3>
+          <div class="svg-frame"><img src="./assets/metas_especificas_vs_discursiva.svg" alt="Metas Específicas vs Discursiva"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: LABORATÓRIO DE ESTUDO DE CASO -->
+    <section id="tab-discursiva" class="tab-panel">
+      <div class="page-header">
+        <div>
+          <h2>Laboratório de Estudo de Caso Discursivo (FCC)</h2>
+          <p>12 casos inéditos de TI + Controle Externo • Método T-N-A-C (Anti-Marcar-X) • Espelho 60 / 25 / 15</p>
+        </div>
+        <div class="btn-row">
+          <select id="caso-select"></select>
+          <span class="badge" id="caso-timer">65:00</span>
+          <button class="btn primary sm" id="caso-timer-btn">▶ Iniciar 65m</button>
+          <button class="btn sm" id="caso-timer-reset">↺</button>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+            <h3 id="caso-titulo" style="margin:0;">Caso</h3>
+            <span class="badge amber" id="caso-dificuldade">Alta</span>
+          </div>
+          <div id="caso-tags" style="margin:8px 0;"></div>
+          <p id="caso-enunciado" style="font-size:13.8px;line-height:1.65;color:#dbeafe;"></p>
+          <h4>Quesitos (Total: 100 pts)</h4>
+          <div id="caso-quesitos"></div>
+
+          <div class="btn-row" style="margin-top:12px;">
+            <button class="btn amber sm" id="btn-toggle-anti">💡 Modo Anti-Marcar-X</button>
+            <button class="btn green sm" id="btn-toggle-modelo">📄 Ver Resposta-Modelo (95–100)</button>
+          </div>
+          <div id="caso-anti-box" style="display:none;margin-top:10px;"></div>
+          <div id="caso-modelo-box" style="display:none;margin-top:10px;"></div>
+        </div>
+
+        <div class="card">
+          <h3>Folha de Resposta Definitiva (Padrão FCC: 25–30 linhas)</h3>
+          <textarea id="caso-editor" class="fcc-editor" placeholder="Comece direto no formato T-N-A-C (Tese → Norma/Framework → Aplicação TCE-GO → Risco/Controle). Evite tópicos soltos e 1ª pessoa..."></textarea>
+          <div class="line-meter">
+            <span id="caso-linhas-info">0 / 30 linhas estimadas (~85 caracteres/linha)</span>
+            <span id="caso-palavras-info">0 palavras • 0 caracteres</span>
+          </div>
+          <div class="bar"><div id="caso-linhas-bar" style="width:0%;"></div></div>
+
+          <h4>Espelho Interativo FCC (Autoavaliação)</h4>
+          <div id="caso-espelho"></div>
+          <div class="btn-row" style="justify-content:space-between;margin-top:12px;">
+            <div>
+              <span style="color:var(--muted);font-size:12.5px;">Nota estimada neste caso:</span>
+              <strong id="caso-nota-atual" style="font-size:22px;color:var(--green);margin-left:8px;">0 / 100</strong>
+            </div>
+            <button class="btn primary" id="btn-salvar-caso">💾 Salvar Rascunho &amp; Nota</button>
+          </div>
+
+          <h4>Sua Evolução nas Discursivas (Meta: 60 → 88+)</h4>
+          <div id="disc-historico" style="font-size:13px;color:var(--muted);"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: SIMULADOR DE QUESTÕES FCC -->
+    <section id="tab-questoes" class="tab-panel">
+      <div class="page-header">
+        <div>
+          <h2>Simulador de Questões Específicas (FCC • Peso 2)</h2>
+          <p>55 questões inéditas comentadas cobrindo as 11 disciplinas do Edital nº 01/2026</p>
+        </div>
+        <div class="btn-row">
+          <select id="quiz-disciplina"></select>
+          <button class="btn primary sm" id="quiz-start-45">Simulado 45q (2h)</button>
+          <button class="btn amber sm" id="quiz-start-erros">Caderno de Erros (<span id="erros-count">0</span>)</button>
+          <button class="btn sm" id="quiz-reset">Limpar Progresso</button>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <div class="kpi"><div class="label">Respondidas</div><div class="val" id="q-kpi-resp">0</div><div class="sub sky">de 55 inéditas</div></div>
+        <div class="kpi"><div class="label">Acertos</div><div class="val" id="q-kpi-pct">0%</div><div class="sub" id="q-kpi-ac">0 acertos</div></div>
+        <div class="kpi"><div class="label">Caderno de Erros</div><div class="val" id="q-kpi-err">0</div><div class="sub warn">Revisão cirúrgica</div></div>
+        <div class="kpi"><div class="label">Cronômetro Simulado</div><div class="val" id="q-kpi-timer">--:--</div><div class="sub sky" id="q-mode-label">Modo Livre</div></div>
+      </div>
+
+      <div class="card" id="quiz-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+          <div id="quiz-meta" class="btn-row"></div>
+          <span id="quiz-pos" style="font-size:13px;color:var(--muted);"></span>
+        </div>
+        <div id="quiz-enunciado" style="font-size:15px;line-height:1.6;margin-bottom:14px;white-space:pre-wrap;"></div>
+        <div id="quiz-alts"></div>
+        <div id="quiz-feedback" style="display:none;margin-top:12px;"></div>
+        <div class="btn-row" style="margin-top:14px;justify-content:space-between;">
+          <button class="btn sm" id="quiz-prev">← Anterior</button>
+          <button class="btn primary sm" id="quiz-next">Próxima →</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Desempenho por Disciplina</h3>
+        <div style="overflow-x:auto;"><table id="quiz-stats-tbl"><thead><tr><th>Disciplina</th><th>Respondidas</th><th>Acertos</th><th>%</th></tr></thead><tbody></tbody></table></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: FLASHCARDS SM-2 -->
+    <section id="tab-flashcards" class="tab-panel">
+      <div class="page-header">
+        <div>
+          <h2>Flashcards SM-2 (Anki no Navegador)</h2>
+          <p>160 cards (125 Específicas + 35 Argumentação Discursiva) • Pacotes <code>.apkg</code> e <code>.tsv</code> prontos na pasta <code>anki\</code></p>
+        </div>
+        <div class="btn-row">
+          <select id="fc-deck"></select>
+          <button class="btn sm" id="fc-only-due">Só pendentes (<span id="fc-due-count">160</span>)</button>
+          <button class="btn sm" id="fc-reset">Reset SM-2</button>
+        </div>
+      </div>
+
+      <div class="grid-4">
+        <div class="kpi"><div class="label">Pendentes Hoje</div><div class="val" id="fc-kpi-due">160</div><div class="sub warn">Revisão espaçada SM-2</div></div>
+        <div class="kpi"><div class="label">Revisados Hoje</div><div class="val" id="fc-kpi-today">0</div><div class="sub sky">Meta: ≥ 40/dia</div></div>
+        <div class="kpi"><div class="label">Dominados (ivl ≥ 4d)</div><div class="val" id="fc-kpi-master">0</div><div class="sub">De 160 cards</div></div>
+        <div class="kpi"><div class="label">Baralho Ativo</div><div class="val" id="fc-kpi-pos" style="font-size:20px;">1/160</div><div class="sub sky">Espaço=virar • 1-4=avaliar</div></div>
+      </div>
+
+      <div class="flashcard-stage" id="fc-stage" tabindex="0">
+        <div>
+          <span class="badge" id="fc-subdeck">Subdeck</span>
+          <div class="fc-front" id="fc-front">Carregando flashcards...</div>
+          <div class="fc-back" id="fc-back" style="display:none;"></div>
+          <div class="trap-box" id="fc-trap" style="display:none;"></div>
+        </div>
+        <div style="text-align:center;color:var(--muted);font-size:12.5px;margin-top:16px;" id="fc-hint">
+          Clique no card ou pressione Espaço para revelar a resposta
+        </div>
+      </div>
+
+      <div class="btn-row" id="fc-rating-row" style="justify-content:center;margin-top:14px;display:none;">
+        <button class="btn red" data-q="1">1 • Errei (10m)</button>
+        <button class="btn amber" data-q="3">2 • Difícil (1d)</button>
+        <button class="btn primary" data-q="4">3 • Bom (3d+)</button>
+        <button class="btn green" data-q="5">4 • Fácil (6d+)</button>
+      </div>
+    </section>
+
+    <!-- TAB 5: MAPAS MENTAIS & LEGISLAÇÃO -->
+    <section id="tab-mapas" class="tab-panel">
+      <div class="page-header">
+        <div>
+          <h2>Mapas Mentais Interativos &amp; Legislação TCE-GO</h2>
+          <p>8 eixos completos de TI Peso 2 + Quadro-resumo do Quarteto Normativo do TCE-GO e Leis Federais</p>
+        </div>
+        <div class="btn-row">
+          <input id="mm-search" type="search" placeholder="Filtrar (ex.: MCP, 17/2024, COBIT)...">
+          <button class="btn sm" id="mm-expand">Expandir</button>
+          <button class="btn sm" id="mm-collapse">Recolher</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Cartões-Resumo: Legislação Aplicada à TI &amp; Normativos do TCE-GO</h3>
+        <div id="leg-grid" class="grid-4" style="margin-bottom:0;"></div>
+      </div>
+
+      <div id="mm-grid" class="grid-2"></div>
+    </section>
+
+    <!-- TAB 6: POMODORO 50/10 & CRONOGRAMA 22 DIAS -->
+    <section id="tab-agenda" class="tab-panel">
+      <div class="page-header">
+        <div>
+          <h2>Pomodoro 50/10, Cronograma 22 Dias &amp; Google Agenda</h2>
+          <p>O modelo matemático provou: <strong>50/10 rende 78,97%</strong> vs 72,87% (25/5) e 66,78% (sem pausa) em TI profunda.</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn green" href="../agenda/TCE_GO_22_Dias_Google_Agenda.ics" download>📅 Baixar .ICS (82 eventos)</a>
+          <a class="btn primary" href="../agenda/importar_google_agenda.html" target="_blank">Instruções Google Agenda</a>
+        </div>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Timer Cognitivo (com alerta sonoro)</h3>
+          <div class="btn-row" style="justify-content:center;margin-bottom:10px;">
+            <button class="btn primary sm" data-pomo="50-10">50 / 10 (Recomendado TI)</button>
+            <button class="btn sm" data-pomo="25-5">25 / 5 (Clássico)</button>
+            <button class="btn sm" data-pomo="65-10">65 / 10 (Estudo de Caso)</button>
+          </div>
+          <div class="pomo-phase" id="pomo-phase">FOCO PROFUNDO • 50 MIN</div>
+          <div class="pomo-display" id="pomo-display">50:00</div>
+          <div class="btn-row" style="justify-content:center;">
+            <button class="btn green" id="pomo-start">▶ Iniciar</button>
+            <button class="btn amber" id="pomo-pause">⏸ Pausar</button>
+            <button class="btn" id="pomo-reset">↺ Reiniciar</button>
+          </div>
+          <p style="text-align:center;color:var(--muted);font-size:12.5px;margin-top:12px;">
+            Blocos concluídos hoje: <strong id="pomo-count" style="color:var(--green);">0</strong> • Ritmo alvo:
+            <select id="agenda-ritmo" style="margin-left:6px;padding:4px 8px;">
+              <option value="4h">4h/dia (Conservador • 47,7% T48)</option>
+              <option value="6h" selected>6h/dia (Base ★ • 62,9% T48 / 21,4% T10)</option>
+              <option value="8h">8h/dia (Intensivo • 74,5% T48 / 40,6% T10)</option>
+            </select>
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Checklist Diário dos 22 Dias (27/12/2026 → 17/01/2027)</h3>
+          <div id="checklist-container" style="max-height:460px;overflow-y:auto;padding-right:4px;"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./data/bundle_data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

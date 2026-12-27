@@ -1,0 +1,19 @@
+{
+  "name": "TCE-GO TI 2027 — Command Center",
+  "short_name": "TCE-GO TI",
+  "description": "Plataforma offline de preparação intensiva (22 dias) para TCE-GO Técnico TI (FCC): Simulador NP FCC, Laboratório de Estudo de Caso 30 linhas, 55 Questões FCC, 160 Flashcards SM-2, 8 Mapas Mentais e Pomodoro 50/10.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#0ea5e9",
+  "orientation": "any",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
